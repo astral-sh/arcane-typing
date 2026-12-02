@@ -2,7 +2,7 @@
 name = "arcane-typing"
 version = "0.2.1"
 description = "Experimental and advanced Python typing patterns for ty users."
-authors = [{ name = "Astral Software Inc.", email = "hey@astral.sh" }]
+authors = [{ name = "Astral Software Inc.", email = "hey@astral.sh" }, { name = "OpenAI" }]
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
